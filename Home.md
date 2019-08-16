@@ -1,4 +1,4 @@
-Note:
+Notice:
 This is a test result.
 
 Participants:
