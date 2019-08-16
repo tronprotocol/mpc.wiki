@@ -17,3 +17,5 @@ Participants:
   - 732c9e812e2b3659763516326c1a8808667432425775e1288d61c01a7b1fe443a7200866aa697e30c4f7cef2faa1420b86ff8e44f3f0e5d1f91977e0a030b2da
 * Random beacon
   - 59df17989f9bbacea4d126da25bd710ffea8a463864797f0100b98bdfb31adac19556a215be7f5fe3d9321ae167175f44222e1dfd4f3230b419182034e548870
+
+see more detail on https://github.com/tronprotocol/documentation-EN/tree/master/docs_without_index/MPC.
