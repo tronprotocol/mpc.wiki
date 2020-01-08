@@ -15,8 +15,11 @@ Completed Participants:
 Ongoing Participants:
 
 * Dimitris Apostolou - dimitris.apostolou@icloud.com
+
 * Fernando - cryptochainbrazil@gmail.com
+
 * Bruno Campos - baiano@tronwallet.me
+
 * 彭峙酿 - jiushigujiu@gmail.com
 
 see more detail on https://github.com/tronprotocol/documentation-en/tree/master/docs_without_index/mpc.
