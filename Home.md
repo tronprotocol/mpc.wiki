@@ -9,7 +9,7 @@ Participants:
 * Jason Neely, 2020-01-07
   - 353044e1540ec813c0acdb2cb7f927b7bb6ae4de5c248008b8a5e35f580f0216745547ec6a418f19dc3d14886069ce694bc66f2d6be8ed6db65100db4789f91b
   
-* Fernando - CryptoChain, 2020-01-07
+* Dirk Frank, 2020-01-07
   - d64c95cab039aa5de4a17235586d708dd35a2038131f74fdc087407abba9b8b57abfc87abac1decbe483020ebdd2d99b35b79d2a4a3349a323eb848ac36025b4
   
 see more detail on https://github.com/tronprotocol/documentation-EN/tree/master/docs_without_index/MPC.
