@@ -12,4 +12,7 @@ Participants:
 * Dirk Frank, 2020-01-07
   - d64c95cab039aa5de4a17235586d708dd35a2038131f74fdc087407abba9b8b57abfc87abac1decbe483020ebdd2d99b35b79d2a4a3349a323eb848ac36025b4
   
+* Dimitris Apostolou, 2020-01-08
+  - dfa2eb727629a544e921e37f1f376df50c653ada11160eec08c43cd91ffab6c7ad178b31ca904e3fdfe6c05ee7e805eb9d818218bf5f3e11c314e133a84059b6
+
 see more detail on https://github.com/tronprotocol/documentation-EN/tree/master/docs_without_index/MPC.
