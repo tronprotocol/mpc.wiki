@@ -12,14 +12,5 @@ Completed Participants:
 * Dirk Frank, 2020-01-07
   - d64c95cab039aa5de4a17235586d708dd35a2038131f74fdc087407abba9b8b57abfc87abac1decbe483020ebdd2d99b35b79d2a4a3349a323eb848ac36025b4
   
-Ongoing Participants:
-
-* Dimitris Apostolou - dimitris.apostolou@icloud.com
-
-* Fernando - cryptochainbrazil@gmail.com
-
-* Bruno Campos - baiano@tronwallet.me
-
-* 彭峙酿 - jiushigujiu@gmail.com
 
 see more detail on https://github.com/tronprotocol/documentation-en/tree/master/docs_without_index/mpc.
