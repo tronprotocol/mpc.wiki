@@ -1,4 +1,4 @@
-Participants:
+Completed Participants:
 
 * Marco - TRON Family, 2020-01-06
   - 2cc9e9d43547699246fe5333d2686f4ea500252d96911cf0d51d76e17ba969e0f86e82ce45124005ad05072cf25cf9f8bd24062d010abf9695722f8f758e6269
@@ -15,4 +15,5 @@ Participants:
 * Dimitris Apostolou, 2020-01-08
   - dfa2eb727629a544e921e37f1f376df50c653ada11160eec08c43cd91ffab6c7ad178b31ca904e3fdfe6c05ee7e805eb9d818218bf5f3e11c314e133a84059b6
 
-see more detail on https://github.com/tronprotocol/documentation-EN/tree/master/docs_without_index/MPC.
+see more detail on https://github.com/tronprotocol/documentation-en/tree/master/docs_without_index/mpc.
+
