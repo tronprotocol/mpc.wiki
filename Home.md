@@ -15,8 +15,5 @@ Completed Participants:
 * Dimitris Apostolou, 2020-01-08
   - dfa2eb727629a544e921e37f1f376df50c653ada11160eec08c43cd91ffab6c7ad178b31ca904e3fdfe6c05ee7e805eb9d818218bf5f3e11c314e133a84059b6
 
-* Fbsobreira, 2020-01-08
-  - 8e620688bb2a585549bf8859d02f8ed8f227ef7ffe805bdc81ae3bd834130c60e8bcb0a971fef0124b81a37bd43cb5de1f097f40ab460ba577628cf0a6af82a5
-  
 see more detail on https://github.com/tronprotocol/documentation-en/tree/master/docs_without_index/mpc.
 
