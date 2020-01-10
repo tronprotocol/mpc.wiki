@@ -18,5 +18,9 @@ Completed Participants:
 * Fbsobreira, 2020-01-09
   - 84edff8c928894e6c780dc1005636a7b6bcc372a454686347d7cfda8955a85feae86ba39e1fa07777ea340e5e3dd971195c552338adabc1b51ae5b2fc5b7b555
 
+* Carsten Stöcker, 2020-01-10
+  - 5a7007baeb55d75d1c4524936037033d0a32d2c7dadb63f76762e366c48d9f6c0fee1544dc4eea7f360b6e7a16f7463789a98b0419fe29036cb732733e405633
+  
+  
 see more detail on https://github.com/tronprotocol/documentation-en/tree/master/docs_without_index/mpc.
 
