@@ -20,7 +20,9 @@ Completed Participants:
 
 * [Carsten Stöcker](https://github.com/tronprotocol/documentation-en/tree/master/docs_without_index/mpc/007), 2020-01-10
   - 5a7007baeb55d75d1c4524936037033d0a32d2c7dadb63f76762e366c48d9f6c0fee1544dc4eea7f360b6e7a16f7463789a98b0419fe29036cb732733e405633
-  
-  
+
+* [Bruno Campos](https://github.com/tronprotocol/documentation-en/tree/master/docs_without_index/mpc/008), 2020-01-11
+  - baf7431addeb397777e6f3ecc817e2a81d083f2d884b5d139ff8c6a04a5bb3e3bedc5716288d234151934be7de030320874ce75dfb93481efae73497d3b9a568
+
 see more detail on https://github.com/tronprotocol/documentation-en/tree/master/docs_without_index/mpc.
 
