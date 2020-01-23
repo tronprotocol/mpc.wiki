@@ -35,6 +35,9 @@ Completed Participants:
 
 * [Aaron Musk](https://github.com/tronprotocol/documentation-en/tree/master/docs_without_index/mpc/012), 2020-01-23
   - 5ad921592359c9fcd4ae8f9774eb92487653fb7b87fc8fc4691e11da2dda82bbeef8f0ba9acb8e78f8ce6265d21faf3781dc9efd8ba6aeea92eac7a070cd23cc
-  
-see more detail on https://github.com/tronprotocol/documentation-en/tree/master/docs_without_index/mpc.
+
+* [Edward](https://github.com/tronprotocol/documentation-en/tree/master/docs_without_index/mpc/013), 2020-01-23
+  - f50da46e57a64d73e6ee2cae2abdeced31bf6a97723a3ec51097084f44680ab8f968c089d78788a98852aa2343e2d4bce87d1b9dcb9530f4edf9283de00618e3
+ 
+see more details on https://github.com/tronprotocol/documentation-en/tree/master/docs_without_index/mpc.
 
