@@ -51,5 +51,8 @@ Completed Participants:
 * [Martin](https://github.com/tronprotocol/documentation-en/tree/master/docs_without_index/mpc/017), 2020-02-02
   - 1389d899cb8324fe3ba79b016e0c4a725e3474632b8495f5e2fe0b2a3d00fed24ea8517c2421c1fecb0dd3b9029ef8b264aa249e3af7d3a2d7cf2e899c200754 
 
+* [Holt Hou](https://github.com/tronprotocol/documentation-en/tree/master/docs_without_index/mpc/018), 2020-02-02
+  - d73bf3d7083639f4dce556870917ef4b1a9ce638ac9953bcd88fe8497d33d2320b3c857bee46410627172fa4e91e808358101f7d5a9bc83cd045813866ca1961
+
 see more details on https://github.com/tronprotocol/documentation-en/tree/master/docs_without_index/mpc.
 
