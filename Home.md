@@ -57,5 +57,8 @@ Completed Participants:
 * [Hong Guo](https://github.com/tronprotocol/documentation-en/tree/master/docs_without_index/mpc/019), 2020-02-02
   - b5bb9c7b755071e9e4391ee382480b4c2140927360e2634cb4e5f833dc45b08c2456d069ec7e270ce6e416607fbbbdc9372a65a1362af516ff031cf410347235
 
+* [Cathy Tan](https://github.com/tronprotocol/documentation-en/tree/master/docs_without_index/mpc/020), 2020-02-02
+  - aae189044e40f95aedf7494275d71bf9bfdb4bed8a05ac3f24a0d6cf6c70e7f1d90d63de023c8aae67d4eba5c8590bd047d01d042a90ac07cc63ba41cec6ece6
+
 see more details on https://github.com/tronprotocol/documentation-en/tree/master/docs_without_index/mpc.
 
