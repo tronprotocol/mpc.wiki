@@ -70,8 +70,7 @@ Completed Participants:
   - 663f887bb091b44d0befcec1cbdce74c33d3766fe9bbcc93e22e25724c908ffe670d7630f91f8bcfad44b7bee22f05576e66e1f6fdabd6f2e5df5156f142f96c
 
 * [Stan Lee](https://github.com/tronprotocol/documentation-en/tree/master/docs_without_index/mpc/024), 2020-02-04
-  - 
-9ec4b61f605d7d0d7ab33257e4291fd9a46fafcc0f31c6e8ace1dbf4ebd4007f58dcd13387b6c4e034e1327c004e706386466bbcf03277b16215540c68a1ac63
+  - 9ec4b61f605d7d0d7ab33257e4291fd9a46fafcc0f31c6e8ace1dbf4ebd4007f58dcd13387b6c4e034e1327c004e706386466bbcf03277b16215540c68a1ac63
 
 see more details on https://github.com/tronprotocol/documentation-en/tree/master/docs_without_index/mpc.
 
