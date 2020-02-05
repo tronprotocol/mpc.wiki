@@ -81,5 +81,8 @@ Completed Participants:
 * [Rani](https://github.com/tronprotocol/documentation-en/tree/master/docs_without_index/mpc/027), 2020-02-04
   - 92e96b2da311f29b7957bd60b771424995befe166fa2dfc40c02d7e90a52f5b775188121f3add78d1c373c32c3a9a59a2e35bfa60c4b40de 5d1b42740bee38d6
 
+* [Xing](https://github.com/tronprotocol/documentation-en/tree/master/docs_without_index/mpc/028), 2020-02-05
+  - 6b6a6bde00b2893301a96eb88321e21277347594151795b6cb3b22d6ae9f8af800029c1381a08619fd558eba0487d57d7be61411e281d11dad0da940c95e2398
+
 see more details on https://github.com/tronprotocol/documentation-en/tree/master/docs_without_index/mpc.
 
