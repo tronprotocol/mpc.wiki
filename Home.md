@@ -90,5 +90,7 @@ Completed Participants:
 * [Taihao Fu](https://github.com/tronprotocol/documentation-en/tree/master/docs_without_index/mpc/030), 2020-02-05
   - 2e592b73f6fac4d0a351d1b9520288cb8832f0382f40e2f7545a1072f83346ac2496ef5a7267d1aa279fe86bf966c81e4bcf374651328bccfe9fea60a0d0ae73
 
+* [Wayne Zhang](https://github.com/tronprotocol/documentation-en/tree/master/docs_without_index/mpc/031), 2020-02-05
+  - c544b91b00446448f3bb869d724515df711ee09f2fb3424934d3f36dce5941a5b9839f20f99448613a9bac271b3e72f1ea6a5290a956d6e993e8300ed207c21d
 see more details on https://github.com/tronprotocol/documentation-en/tree/master/docs_without_index/mpc.
 
