@@ -106,7 +106,7 @@ Completed Participants:
   - 049b6fe7283404eac1cdbf0f9b7e061d7c1ead29c7f6f433ec78d57843fbcc1b62ecb227d82c13e6427572cec5dd6d44b16519564f3a0d919723304cc4e7c330
 
 * [Jeancky Jiang](https://github.com/tronprotocol/documentation-en/tree/master/docs_without_index/mpc/036), 2020-02-07
-  -f8446aed5ed50b4766a9bc326ae599dea2bdfcfb4093c8e42b2ea98b1334b460a49ac6efcb53e96dff940351805fcb434a144a893c8a8c657b98e7cd7275133b
+  - f8446aed5ed50b4766a9bc326ae599dea2bdfcfb4093c8e42b2ea98b1334b460a49ac6efcb53e96dff940351805fcb434a144a893c8a8c657b98e7cd7275133b
 
 see more details on https://github.com/tronprotocol/documentation-en/tree/master/docs_without_index/mpc.
 
