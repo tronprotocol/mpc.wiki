@@ -93,5 +93,17 @@ Completed Participants:
 * [Wayne Zhang](https://github.com/tronprotocol/documentation-en/tree/master/docs_without_index/mpc/031), 2020-02-05
   - c544b91b00446448f3bb869d724515df711ee09f2fb3424934d3f36dce5941a5b9839f20f99448613a9bac271b3e72f1ea6a5290a956d6e993e8300ed207c21d
 
+* [LEUNG Cheung](https://github.com/tronprotocol/documentation-en/tree/master/docs_without_index/mpc/032), 2020-02-06
+  - cb79d387cf4be8954e9a9570eadaa014162d6e039f11c21fe9c85be57ffbc5a5ff6e946586d1447d3453cdd3c3f51cae07b599d8424131802a86b1024819877a
+
+* [Oleksandr Zolotarov](https://github.com/tronprotocol/documentation-en/tree/master/docs_without_index/mpc/033), 2020-02-06
+  - 54f5f2472af60d237c58865b8d7baaa13c99426f41af6e305dbcec88f8b62e052f54b70ef037870c93840017c5eacfe937c43291a4a09b5dd433f3c53c7f95eb
+
+* [Sakary Jia](https://github.com/tronprotocol/documentation-en/tree/master/docs_without_index/mpc/034), 2020-02-06
+  - 542dc4f4e263826880fdd83d4c0408584c99d00ec02e9bd562aa8d7a7d01ec4c0f583bca084b3f1e38123460069b4bf259a347b3c0ffa05fbbd1f9f8a11b4897
+
+* [Maik (TRON-Family)](https://github.com/tronprotocol/documentation-en/tree/master/docs_without_index/mpc/035), 2020-02-06
+  - 049b6fe7283404eac1cdbf0f9b7e061d7c1ead29c7f6f433ec78d57843fbcc1b62ecb227d82c13e6427572cec5dd6d44b16519564f3a0d919723304cc4e7c330
+
 see more details on https://github.com/tronprotocol/documentation-en/tree/master/docs_without_index/mpc.
 
