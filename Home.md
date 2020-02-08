@@ -114,5 +114,8 @@ Completed Participants:
 * [Alex Huang](https://github.com/tronprotocol/documentation-en/tree/master/docs_without_index/mpc/038), 2020-02-08
   - e76d6090a3ec07caae057e29f7e893bdb9bc66fb62916d2d3501442077cd47dbc58e9834fe064cb0b5ef335740f1b779fca263d95011f268bd9f58f3b7fc44c0
 
+* [Olivier Zhang](https://github.com/tronprotocol/documentation-en/tree/master/docs_without_index/mpc/039), 2020-02-08
+  - 5589c2df555261dcbd899ff677b82f939c968d87074b71cb9e80ef32ae35682e8e2bb47b8160c9ba6805315d0c549bc50b2053b0b848c41ef5009d03ecb209e8
+
 see more details on https://github.com/tronprotocol/documentation-en/tree/master/docs_without_index/mpc.
 
