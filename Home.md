@@ -120,5 +120,8 @@ Completed Participants:
 * [dzhcrypto](https://github.com/tronprotocol/documentation-en/tree/master/docs_without_index/mpc/040), 2020-02-08
   - 578b9949d50581a22953dfa44681bd448abf7cfcdb18e34845d538881bc57400fd1c8f596e032665ad56e262e9a67065feab007b357dcb3a7f39e9c466a7a7d4
 
+* [Harry Xu](https://github.com/tronprotocol/documentation-en/tree/master/docs_without_index/mpc/041), 2020-02-08
+  - f797c42521d6b83097ea98e9c0e04057bbe09f8f64469623d11886998788f428cf9d928d9a591aa93327a41278a61d6678ad1adeabde9256b1c53da027c33c7d
+
 see more details on https://github.com/tronprotocol/documentation-en/tree/master/docs_without_index/mpc.
 
