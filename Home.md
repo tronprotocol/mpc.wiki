@@ -123,5 +123,17 @@ Completed Participants:
 * [Harry Xu](https://github.com/tronprotocol/documentation-en/tree/master/docs_without_index/mpc/041), 2020-02-08
   - f797c42521d6b83097ea98e9c0e04057bbe09f8f64469623d11886998788f428cf9d928d9a591aa93327a41278a61d6678ad1adeabde9256b1c53da027c33c7d
 
+* [Mangumpit Leo](https://github.com/tronprotocol/documentation-en/tree/master/docs_without_index/mpc/042), 2020-02-09
+  - 3b81729d39dca96a86296dd6e02685f55b3be07615ee5184d38142b0bfc29e445b641c244607ef1f96bfba24c66b587b4e7baf2507bb2693578d9d136370ee14
+
+* [Leon Ji](https://github.com/tronprotocol/documentation-en/tree/master/docs_without_index/mpc/043), 2020-02-09
+  - ec9bc7d388ab7c08b2c10d08448ac31fe6b45b3e30dae4306b97d86a5a2d73ceb195fdb1e7ff8f34c768cb8701ec83db038948196af2d01138da35087c5675ab
+
+* [Nile](https://github.com/tronprotocol/documentation-en/tree/master/docs_without_index/mpc/044), 2020-02-09
+  - 75c4527dacef01c926c3e4f7df29055c09d656119bb1fda1e2c76d7b446a78bb6dfd7982993568dd4a8b0bade8c08c92df791ece168bbade5b61cb5966e60987
+
+* [Cris Wang](https://github.com/tronprotocol/documentation-en/tree/master/docs_without_index/mpc/045), 2020-02-09
+  - 299642209f72a6e0ec82852d7549f2f79493fd6c8195c6ecf051b0fc5cf5380042be6ed16749513842d260e31211ab0ad8e4b1caed41a750a1e0574e7130e816
+
 see more details on https://github.com/tronprotocol/documentation-en/tree/master/docs_without_index/mpc.
 
