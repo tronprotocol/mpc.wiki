@@ -141,5 +141,8 @@ Completed Participants:
 * [Dorian Wu](https://github.com/tronprotocol/documentation-en/tree/master/docs_without_index/mpc/047), 2020-02-10
   - d610b3e1c407fd85b01867ed5be1009cd2b87a02e634428a2a98b87bbb2539a96f4912f66b0ed361fd265ee53e6ede31a5bb8d2f3ea326f0d2c9c1a28399c5a6
 
+* [Allen Cheng](https://github.com/tronprotocol/documentation-en/tree/master/docs_without_index/mpc/048), 2020-02-10
+  - 7a3b9e580f11efc6a460b253cf76ee59ada5d7f059ef1d93a8f2be80da27c209b15ce648aab5bd262ad6d84f89bed2eee9fac4c1e30aafd0d3bcda3833f06210
+
 see more details on https://github.com/tronprotocol/documentation-en/tree/master/docs_without_index/mpc.
 
