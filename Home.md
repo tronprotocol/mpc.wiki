@@ -135,5 +135,8 @@ Completed Participants:
 * [Cris Wang](https://github.com/tronprotocol/documentation-en/tree/master/docs_without_index/mpc/045), 2020-02-09
   - 299642209f72a6e0ec82852d7549f2f79493fd6c8195c6ecf051b0fc5cf5380042be6ed16749513842d260e31211ab0ad8e4b1caed41a750a1e0574e7130e816
 
+* [Imart Kang](https://github.com/tronprotocol/documentation-en/tree/master/docs_without_index/mpc/046), 2020-02-10
+  - 0ad6b6e8f888e5e4f3801bc67b9200fc5b09fd324bb962396778eeef7210547f6f140c04c46217fdf6794b909ba09e935d026a8b4558283e0cd3039f0607b34f
+
 see more details on https://github.com/tronprotocol/documentation-en/tree/master/docs_without_index/mpc.
 
