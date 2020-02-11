@@ -144,5 +144,8 @@ Completed Participants:
 * [Allen Cheng](https://github.com/tronprotocol/documentation-en/tree/master/docs_without_index/mpc/048), 2020-02-10
   - 7a3b9e580f11efc6a460b253cf76ee59ada5d7f059ef1d93a8f2be80da27c209b15ce648aab5bd262ad6d84f89bed2eee9fac4c1e30aafd0d3bcda3833f06210
 
+* [dzyk ](https://github.com/tronprotocol/documentation-en/tree/master/docs_without_index/mpc/049), 2020-02-11
+  - 1c73e6dd54ef2890a992a68b4e83848fbf39f0b0e85ec07c7a7ad7768686b32db7356f05d7a9950549eb20b7ef41b3942934e2f17a2ef3aa54a82d0ad066486f
+
 see more details on https://github.com/tronprotocol/documentation-en/tree/master/docs_without_index/mpc.
 
