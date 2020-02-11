@@ -150,5 +150,8 @@ Completed Participants:
 * [Allen Lee](https://github.com/tronprotocol/documentation-en/tree/master/docs_without_index/mpc/050), 2020-02-11
   - e3e771f08374639a1bfc3a0fefe2cb4376ea21b6683dfc06d9d46cb8de35a7f61189e2eea52ff9c1181d6f4a8439e99664d93b431dc81a36f880361dae2551ba
 
+* [Rick Zhu](https://github.com/tronprotocol/documentation-en/tree/master/docs_without_index/mpc/051), 2020-02-11
+  - a45e678af85b9d093dfa595470ddcf74b63a5905c94ebf5687ac8407eaff207b924e665ad25a81f76a9f0dccfa57379e71280dad3a4b635d7d643b46193c1a5a
+
 see more details on https://github.com/tronprotocol/documentation-en/tree/master/docs_without_index/mpc.
 
