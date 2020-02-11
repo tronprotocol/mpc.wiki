@@ -153,5 +153,8 @@ Completed Participants:
 * [Rick Zhu](https://github.com/tronprotocol/documentation-en/tree/master/docs_without_index/mpc/051), 2020-02-11
   - a45e678af85b9d093dfa595470ddcf74b63a5905c94ebf5687ac8407eaff207b924e665ad25a81f76a9f0dccfa57379e71280dad3a4b635d7d643b46193c1a5a
 
+* [Charis Wang](https://github.com/tronprotocol/documentation-en/tree/master/docs_without_index/mpc/052), 2020-02-11
+  - 9e529d2aba3f3d33d858f86b956aa77dba1430b62ee3cfc6329aa85fd4baf1a27eec599125d4b7d84bdb2b834b7993d8500ba114b09a2a4d9b62cc2c229b90d2
+
 see more details on https://github.com/tronprotocol/documentation-en/tree/master/docs_without_index/mpc.
 
