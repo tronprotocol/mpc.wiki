@@ -174,5 +174,8 @@ Completed Participants:
 * [Yuki Xue](https://github.com/tronprotocol/documentation-en/tree/master/docs_without_index/mpc/058), 2020-02-13
   - 1f2b1eee636ff180307fc32165a419b2c4b714d3b5b3babc58df794781ca2f4e675faa30129ca3e78eb8696efd6271383555af89e0db2d559bd33f677c74c19b
 
+* [Boyan Shen](https://github.com/tronprotocol/documentation-en/tree/master/docs_without_index/mpc/059), 2020-02-13
+  - b3368c2046079a68703b5c1a78d88a383f670efefba29d4d469969ddb77a4e5f1dcf60658ee1f81eaf309693ef418fe3e430aa39fc2d88338d9d384e764a345e
+
 see more details on https://github.com/tronprotocol/documentation-en/tree/master/docs_without_index/mpc.
 
