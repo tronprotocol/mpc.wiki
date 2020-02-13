@@ -168,5 +168,11 @@ Completed Participants:
 * [Adam Silver](https://github.com/tronprotocol/documentation-en/tree/master/docs_without_index/mpc/056), 2020-02-13
   - a3edd6668b36244dfd5e95c47eb76aed243a8eeabea437209f2f47ff7059aef10ba92c45671d2a7610b18fdbde2d1909644ece17ddfab8bf5d459a4ce3a21581
 
+* [Bruce](https://github.com/tronprotocol/documentation-en/tree/master/docs_without_index/mpc/057), 2020-02-13
+  - 2b19257f1d5ef7ba1982d6ad33d21026b4a461168d4ea22623d0869f0a64057b97d30e3fc2c9603f92ef07043ba05d72140aac34af7d8179cd1a76bc79980ce1
+
+* [Yuki Xue](https://github.com/tronprotocol/documentation-en/tree/master/docs_without_index/mpc/058), 2020-02-13
+  - 1f2b1eee636ff180307fc32165a419b2c4b714d3b5b3babc58df794781ca2f4e675faa30129ca3e78eb8696efd6271383555af89e0db2d559bd33f677c74c19b
+
 see more details on https://github.com/tronprotocol/documentation-en/tree/master/docs_without_index/mpc.
 
