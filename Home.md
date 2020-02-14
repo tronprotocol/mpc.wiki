@@ -180,5 +180,8 @@ Completed Participants:
 * [Slogan Wang](https://github.com/tronprotocol/documentation-en/tree/master/docs_without_index/mpc/060), 2020-02-14
   - 93b0d3f1ac654c58501304b4d13112215fecd1abb5e1402b68d176ce73f3af3a91f295ef185e015090f564d44690e33d6b9b739be133af1fe71de7d64a83e122
 
+* [David Stern](https://github.com/tronprotocol/documentation-en/tree/master/docs_without_index/mpc/061), 2020-02-14
+  - dd73b604cbfb92cc9167080e9e118383071badfc85a7e3b7da4519aadd219cef71cd898b03e30aa83967442c98cba98fe11a2e9f54b490da2c24d55de5cbe3a3
+
 see more details on https://github.com/tronprotocol/documentation-en/tree/master/docs_without_index/mpc.
 
