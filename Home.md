@@ -201,6 +201,9 @@ Completed Participants:
 * [Maxim Sergeev](https://github.com/tronprotocol/documentation-en/tree/master/docs_without_index/mpc/067), 2020-02-18
   - 6d5c5855fc9585ee235f8eea6adc48c07b083a2847373938a29881c15998579692ac80a95257b8508a5f0d674793cb75394d86dcb873ef79eff56db07a438c4a
 
+* [JK ](https://github.com/tronprotocol/documentation-en/tree/master/docs_without_index/mpc/068), 2020-02-18
+  - d3db1aac0c30eff4c1f1296fd30762a0478310161d2db336f30ab7a4798cd6f10c7a40db9290f973164c8ec539525db851768b36e5f8e87a7f19e654342ece12
+
 
 see more details on https://github.com/tronprotocol/documentation-en/tree/master/docs_without_index/mpc.
 
