@@ -195,5 +195,8 @@ Completed Participants:
 * [Teslenko Andrey](https://github.com/tronprotocol/documentation-en/tree/master/docs_without_index/mpc/065), 2020-02-17
   - 6c41e293311d72e889ed120616a3187e7b91eb84dfc0ea2d562f205ad1a6a40a375527e75e402657e4273bb2c5e67174f0fc983a683120d71829b241a37eeaa9
 
+* [Kane Sun](https://github.com/tronprotocol/documentation-en/tree/master/docs_without_index/mpc/066), 2020-02-18
+  - 38643b08cc3f34be955863181276df267aa9a5b2d6805c5f094ab6f840c25e99f8c6f509373ed739f68b00e22748751998af36ce39fc609d38ae5b0ee3a19f59
+
 see more details on https://github.com/tronprotocol/documentation-en/tree/master/docs_without_index/mpc.
 
