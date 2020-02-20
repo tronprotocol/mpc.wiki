@@ -213,5 +213,8 @@ Completed Participants:
 * [KrazyKewl Bruce](https://github.com/tronprotocol/documentation-en/tree/master/docs_without_index/mpc/071), 2020-02-20
   - c935f23abcfc7bef3135a0f669934869fcbc1ca901c10d1c4e8bedfb0d730d37ad486a55e634fdf08fb654aa97756e6a84f0029bbceaa35877febc8cd270cdf4
 
+* [Steven Cabrera Londoño](https://github.com/tronprotocol/documentation-en/tree/master/docs_without_index/mpc/072), 2020-02-20
+  - e08026d4aef2b9067cda4ebfb584ab2a8a0464e4ac7f2d124abaa3376b6458b5b12b39fd4979999d46b9cb9ab481d30bc9f5f383492a31d83e85366fcd7b6c74
+
 see more details on https://github.com/tronprotocol/documentation-en/tree/master/docs_without_index/mpc.
 
