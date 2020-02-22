@@ -225,5 +225,8 @@ Completed Participants:
 * [Jacky](https://github.com/tronprotocol/documentation-en/tree/master/docs_without_index/mpc/075), 2020-02-21
   - 29e456d029114d3d78493c66a5d2f6c938c46fd76ee9ec742d47720bd52b8b817c7d59c21e1633982e6e0ed68fc1ed3832ab54796441e47465019a0453cca188
 
+* [Denis Pitcher](https://github.com/tronprotocol/documentation-en/tree/master/docs_without_index/mpc/076), 2020-02-22
+  - a584fb3ae284748641c32d183f12ae30d0590f2ab0673de42da73ab8e299a0f735fd87bf81472462486905d8f3c06e4454bfb9e8c546c642ac92dea59b88afff
+
 see more details on https://github.com/tronprotocol/documentation-en/tree/master/docs_without_index/mpc.
 
