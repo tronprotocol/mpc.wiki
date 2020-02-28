@@ -240,5 +240,14 @@ Completed Participants:
 * [Moon Liu](https://github.com/tronprotocol/documentation-en/tree/master/docs_without_index/mpc/080), 2020-02-25
   - c9546961bdba441512a4cbdb1ca0463a53882b6b5b348c46064cc620a84dfe92f1510ae79c65069c5f4ccfd5a780f284d5506754a47cac25220b2a2a48108a38
 
+* [Jimmy](https://github.com/tronprotocol/documentation-en/tree/master/docs_without_index/mpc/081), 2020-02-26
+  - b540f9044a863832496988c9fc205f0426ee34871a2aeca7b5166fed847afef149fac2b65335fcbd2fbf018c9ec6ea7e7b33c60b64132f13994207381a219b40
+
+* [Josie Wang](https://github.com/tronprotocol/documentation-en/tree/master/docs_without_index/mpc/082), 2020-02-27
+  - d08687621735af2a72856f100335f6ac6f32a26e49dc9870d5ad2f78e5c534eeab0caa40392816d845c6bea1cd899c1d6689c45ea10acec107e81dfd27348901
+
+* [Tiffani Yang](https://github.com/tronprotocol/documentation-en/tree/master/docs_without_index/mpc/083), 2020-02-28
+  - 7c1859a156c87007ca5feb57af87409e213b2e0b82e9ce17de421487b689298956b2bf4cc5cd6315c066fef7c90dd70a972676228a0cb3b3a7401f3464428b8a
+
 see more details on https://github.com/tronprotocol/documentation-en/tree/master/docs_without_index/mpc.
 
