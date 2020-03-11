@@ -261,5 +261,8 @@ Completed Participants:
 * [Shadow Q](https://github.com/tronprotocol/documentation-en/tree/master/docs_without_index/mpc/088), 2020-03-05
   - 647b384c3fcba55c57be6971f93c625c30ea5aaeb75c965dbe8bd7a6c7a049e1e72403c8bad02bf2f858b071887462db1b38a276600d73ff74367924083fa136
 
+* [Elon Xu](https://github.com/tronprotocol/documentation-en/tree/master/docs_without_index/mpc/089), 2020-03-06
+  - e15dca7564881250a1cb5bf6e3431efb77e8c0a315e24b5aab6a70c94c3b51cfc4d98aba89eaa03040575b4555981a0725ab5a0a4db970b4db43d232ad45415c
+
 see more details on https://github.com/tronprotocol/documentation-en/tree/master/docs_without_index/mpc.
 
