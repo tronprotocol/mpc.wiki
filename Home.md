@@ -264,5 +264,8 @@ Completed Participants:
 * [Elon Xu](https://github.com/tronprotocol/documentation-en/tree/master/docs_without_index/mpc/089), 2020-03-06
   - e15dca7564881250a1cb5bf6e3431efb77e8c0a315e24b5aab6a70c94c3b51cfc4d98aba89eaa03040575b4555981a0725ab5a0a4db970b4db43d232ad45415c
 
+* [Aldo Urem](https://github.com/tronprotocol/documentation-en/tree/master/docs_without_index/mpc/090), 2020-03-07
+  - cf8e1b4b7cbf78ea43905cb36d0eec427ca92de31c50ac0720aa2a0ef917103e7540e3ff69767f049045fa06525c91eff6d4bfd91e7c69886b81b6414da5908d
+
 see more details on https://github.com/tronprotocol/documentation-en/tree/master/docs_without_index/mpc.
 
