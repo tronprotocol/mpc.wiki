@@ -279,5 +279,8 @@ Completed Participants:
 * [Slash Wang](https://github.com/tronprotocol/documentation-en/tree/develop/docs_without_index/mpc/094), 2020-03-12
   - 9d19ef438845b2a243220ee61c589975d524d475e43ef5f3f08069ce78ac0ac94e96011330cbde605569016aaed36fbdcee06a2070023e977cba1b11fb8245d0
 
+* [Roney Charles](https://github.com/tronprotocol/documentation-en/tree/develop/docs_without_index/mpc/095), 2020-03-13
+  - d8d776d4b8641d03e8d438c65d576bba5f4096dbabac8ebbbe0a2243cde4342367d5b4f2f157a67554bde5a6c8b35176657a6ab7def19800d6b5b52be4ec5cd5
+
 see more details on https://github.com/tronprotocol/documentation-en/tree/develop/docs_without_index/mpc.
 
