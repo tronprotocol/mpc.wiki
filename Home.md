@@ -297,5 +297,8 @@ Completed Participants:
 * [TronLive](https://github.com/tronprotocol/documentation-en/tree/develop/docs_without_index/mpc/100), 2020-03-24
   - 3d3256fcaf91063991618de959869422bdd0b7cac0fe2d3758ff24b5dc80ef827da834af06dd57e5a02023913eeeea3bcb09452a48834003f3979c7c1cffd5e0
 
+* [Random Beacon](https://github.com/tronprotocol/documentation-en/tree/develop/docs_without_index/mpc/randombeacon), 2020-06-09
+  - 10dff90160cc2de9155e27a232cedbf4ee92992096b5167c1bd2b0eaa74cd32e4c68ac9eb2797c81392d317687ab971a44d85709cfaeb6b21658552b86f0db2c
+  
 see more details on https://github.com/tronprotocol/documentation-en/tree/develop/docs_without_index/mpc.
 
